@@ -1,12 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "standalone",
-  /* config options here */
+  output: "standalone",             // aman untuk Vercel, bukan 'export'
+  reactStrictMode: false,           // sesuai kebutuhanmu
   typescript: {
-    ignoreBuildErrors: true,
+    ignoreBuildErrors: false,       // saranku: false supaya error ketahuan
   },
-  reactStrictMode: false,
+  images: {
+    // kalau kamu butuh setelan dari JS tadi:
+    unoptimized: true,              // opsional, boleh dihapus kalau tidak perlu
+  },
+  trailingSlash: true,              // kalau kamu ingin semua URL ber-slash di akhir
 };
 
 export default nextConfig;
