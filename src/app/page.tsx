@@ -110,7 +110,6 @@ import {
   Mail,
   Calendar,
   Timer,
-  Stopwatch,
   Hourglass,
   AlertTriangle,
   AlertCircle,
@@ -122,7 +121,6 @@ import {
   Medal as MedalIcon,
   Award as AwardIcon,
   Trophy as TrophyIcon,
-  Crown2,
   Target as TargetIcon,
   Zap as ZapIcon,
   Flame as FlameIcon,
@@ -454,7 +452,6 @@ export default function JEPreLaunchRegistration() {
             <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold text-emerald-900/90 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-300">
               Jadilah Pendiri Peradaban Ekonomi Baru.
             </h2>
-            
             {/* Sub-headline */}
             <p className="text-lg md:text-2xl text-slate-700 max-w-5xl mx-auto animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-400">
               2026 adalah titik balik sejarah. Tiket masuk ke Ekosistem JE-P3 (pppbisnis.com) sekarang terbuka.
